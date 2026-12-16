@@ -24,6 +24,8 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm run build
+      - name: Validate Cloudflare static deployment
+        run: npx --no-install wrangler deploy --dry-run
 
   pull-request:
     name: Open pull request
