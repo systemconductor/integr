@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "integr",
+  "previews": {},
   "compatibility_date": "2026-12-16",
   // Build even when Workers Builds runs only the deploy command.
   "build": {
